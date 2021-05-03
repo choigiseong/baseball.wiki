@@ -1,1 +1,1 @@
-Welcome to the baseball wiki!
+Welcome to the CPR (coco, pengdori, Rano)!!
