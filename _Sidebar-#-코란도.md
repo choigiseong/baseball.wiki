@@ -2,4 +2,4 @@
 - [2021.05.03](https://github.com/ChoiGiSung/baseball/wiki/회의록-(2021.05.03))
 
 # 회고
-- [2021.05.03]()
+- [2021.05.03](https://github.com/ChoiGiSung/baseball/wiki/회고-(2021.05.03))
