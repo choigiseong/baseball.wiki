@@ -83,7 +83,7 @@ P5 : 그냥 사소한 의견입니다. (Approve)
 ### **5.** 이미지로 보는 설명
 
 **브랜치 규칙**  
-<img src="https://user-images.githubusercontent.com/33610315/116897018-c5835d00-ac6f-11eb-9ed3-df97b4a1b001.png" width="300" />
+<img src="https://user-images.githubusercontent.com/33610315/116897018-c5835d00-ac6f-11eb-9ed3-df97b4a1b001.png" width="400" />
 
 **프로젝트 관리 (Milestone, Issues, checkboxs)**  
-<img src="https://user-images.githubusercontent.com/33610315/116896461-3c6c2600-ac6f-11eb-8151-15848e64e149.png" width="300" />
+<img src="https://user-images.githubusercontent.com/33610315/116896461-3c6c2600-ac6f-11eb-8151-15848e64e149.png" width="400" />
