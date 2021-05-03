@@ -40,14 +40,14 @@ P5 : 그냥 사소한 의견입니다. (Approve)
 
 ### **4.** Projects, Milestone, Issues
 
-1. ***Projects***
+1. **_Projects_**
 
    - 프로젝트는 `FE`, `BE` 모두 한 공간에서 사용!
      - 현재 Projects는 **코란도 야구게임**이라는 이름으로 생성되어 있음
    - _To do_ 부분에는 작성했던 Issues들이 있을 것.
      - 작업 시작할 때 _In Progress_ 로 드래그해놓기!
 
-2. ***Milestone***
+2. **_Milestone_**
 
    - 마일스톤은 어떠한 작업을 시작할 때 꼭 만들기!! (**Issue 만들기 전에!**)
    - 예시
@@ -55,7 +55,7 @@ P5 : 그냥 사소한 의견입니다. (Approve)
      - Due date는 설정해도 안해도 됨!! (일종의 **데드라인** 정해놓는 것!)
        - 진행상황 보면서 데드라인 정할 수도 있음!
 
-3. ***Issues***
+3. **_Issues_**
 
    - Issue를 만들 때는 어떠한 Milestone에 포함되어야 함. (위 과정에 써있듯, Milestone을 만들고 작업)
    - 예시 (위 Milestone 예시와 이어짐)
@@ -75,7 +75,15 @@ P5 : 그냥 사소한 의견입니다. (Approve)
          - [X] 난 체크된 체크박스!!
          ```
 
-4. ***Milestone, Issues, checkboxs..?***
+4. **_Milestone, Issues, checkboxs..?_**
    - 간단하게 보면 제일 큰 틀은 **Milestone**
    - 다음은 **Issues**
    - 마지막은 Issue안의 **checkboxs**
+
+### **5.** 이미지로 보는 설명
+
+**브랜치 규칙**  
+<img src="https://user-images.githubusercontent.com/33610315/116897018-c5835d00-ac6f-11eb-9ed3-df97b4a1b001.png" width="300" />
+
+**프로젝트 관리 (Milestone, Issues, checkboxs)**  
+<img src="https://user-images.githubusercontent.com/33610315/116896461-3c6c2600-ac6f-11eb-8151-15848e64e149.png" width="300" />
