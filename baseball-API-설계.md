@@ -50,7 +50,7 @@
 ### Response 포맷
 ```json
 {
-    "game_number" : 1,
+    "game_id" : 1,
     "user" :{
         "team_name" : "두산",
         "player_name" : [
