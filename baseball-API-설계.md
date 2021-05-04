@@ -1,3 +1,6 @@
+# postman 
+https://documenter.getpostman.com/view/15264844/TzRNEpcQ
+
 # API 설계
 ## 1. 메인 페이지 팀 조회 API
 
