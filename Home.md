@@ -9,5 +9,5 @@
 | **FE** | [Rano](https://github.com/17-sss) | <img src="https://user-images.githubusercontent.com/33610315/116847942-8b419d80-ac26-11eb-9f13-69db2517fff5.png" width="300"/> |
 
 ## CPR WIKI 😀
-- [협업룰](https://github.com/ChoiGiSung/baseball/wiki/CPR-협업룰) 
+- [CPR : 협업룰](https://github.com/ChoiGiSung/baseball/wiki/CPR-협업룰) 
 - [CPR : API 설계 (1주차)](https://github.com/ChoiGiSung/baseball/wiki/baseball-API-설계)
