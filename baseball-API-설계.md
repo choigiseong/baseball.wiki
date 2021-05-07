@@ -6,7 +6,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     메인 페이지     |     GET     | /api/main|
+|     메인 페이지     |     GET     | /api/intro|
 
 
 ### Response 포맷
@@ -35,16 +35,16 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 }
 ```
 
-## 2. 팀 선택 API
+## 2 팀 선택 API
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     팀 선택     |     POST     | /api/play |
+|     home 팀 선택     |     POST     | /api/games/type-home |
+|     away 팀 선택     |     POST     | /api/games/type-away |
 
 ### Request 포맷
 
 ```json
 {
-    "type" : "home", //home 수비, away 공격
     "player" : "두산",
     "opponent" : "기아"
 }
@@ -56,7 +56,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
     "game_id" : 1,
     "user" :{
         "team_name" : "두산",
-        "player_name" : [
+        "players" : [
             {
                 "id" : 1,
                 "name" : "양의지",
@@ -76,7 +76,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
     },
     "opponent" : {
         "team_name" : "기아",
-        "player_name" : [
+        "players" : [
             {
                 "id" : 4,
                 "name" : "호날두",
@@ -101,13 +101,13 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     선수 아웃,안타 이벤트     |     PUT     | /api/players/:player_id/log |
+|     선수 아웃,안타 이벤트     |     PUT     | /api/players/:player_id/record|
 
 ### Request 포맷
 
 ```json
 {
-    "log" : "안타" //안타, 아웃
+    "record" : "hits" //hits, out
 }
 ```
 
@@ -126,7 +126,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 ```json
 {
-    "team" : "두산",
+    "team_name" : "두산",
     "round" : 1, //인덱스로 사용
     "point" : 0
 }
@@ -174,7 +174,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 {
     "user" :{
         "team_name" : "두산",
-        "player_name" : [
+        "players" : [
             {
                 "id" : 1,
                 "name" : "양의지",
@@ -203,7 +203,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
     },
     "opponent" : {
         "team_name" : "기아",
-        "player_name" : [
+        "players" : [
             {
                 "id" : 4,
                 "name" : "호날두",
