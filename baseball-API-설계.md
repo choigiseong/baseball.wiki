@@ -12,24 +12,24 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 ### Response 포맷
 ```json
 {
-    "teams" : [
+    "teams": [
         {
-            "name" : "두산"
+            "name": "SSG 랜더스"
         },
         {
-            "name" : "기아"
+            "name": "기아 타이거즈"
         },
         {
-            "name" : "넥센"
+            "name": "두산 베어스"
         },
         {
-            "name" : "삼성"
+            "name": "롯데 자이언츠"
         },
         {
-            "name" : "KT"
+            "name": "키움 히어로즈"
         },
         {
-            "name" : "SSG"
+            "name": "한화 이글스"
         }
     ]
 }
@@ -45,53 +45,61 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 ```json
 {
-    "player" : "두산",
-    "opponent" : "기아"
+    "user" : "기아 타이거즈",
+    "opponent" : "롯데 자이언츠"
 }
 ```
 
 ### Response 포맷
 ```json
 {
-    "game_id" : 1,
-    "user" :{
-        "team_name" : "두산",
-        "players" : [
+    "game_id": 2,
+    "user": {
+        "team_name": "기아 타이거즈",
+        "players": [
             {
-                "id" : 1,
-                "name" : "양의지",
-                "type" : "투수"
+                "id": 19,
+                "name": "나지완",
+                "type": "투수",
+                "at_bat": 2,
+                "hits": 1,
+                "out": 1,
+                "average": 0.5
             },
             {
-                "id" : 2,
-                "name" : "유희관",
-                "type" : "타자"
+                "id": 20,
+                "name": "최형우",
+                "type": "타자",
+                "at_bat": 2,
+                "hits": 0,
+                "out": 2,
+                "average": 0.0
             },
-            {
-                "id" : 3,
-                "name" : "메시",
-                "type" : "타자"
-            }
+             ...
         ]
     },
-    "opponent" : {
-        "team_name" : "기아",
-        "players" : [
+    "opponent": {
+        "team_name": "롯데 자이언츠",
+        "players": [
             {
-                "id" : 4,
-                "name" : "호날두",
-                "type" : "투수"
+                "id": 46,
+                "name": "정훈",
+                "type": "투수",
+                "at_bat": 2,
+                "hits": 2,
+                "out": 2,
+                "average": 1.0
             },
             {
-                "id" : 5,
-                "name" : "추신수",
-                "type" : "타자"
+                "id": 47,
+                "name": "손아섭",
+                "type": "타자",
+                "at_bat": 2,
+                "hits": 0,
+                "out": 2,
+                "average": 0.0
             },
-            {
-                "id" : 6,
-                "name" : "추성훈",
-                "type" : "타자"
-            }
+            ...
         ]
     }
 }
@@ -107,7 +115,7 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 ```json
 {
-    "record" : "hits" //hits, out
+    "record" : "HITS" // HITS,OUT
 }
 ```
 
@@ -126,9 +134,9 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 
 ```json
 {
-    "team_name" : "두산",
-    "round" : 1, //인덱스로 사용
-    "point" : 0
+    "team_name" : "롯데 자이언츠",
+    "round" : 3,
+    "point" : 5
 }
 ```
 
@@ -147,16 +155,19 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 ### Response 포맷
 ```json
 {
-    "user" :{
-        "team_name" : "두산",
-        "point" : [
-             1,0,0,0
+    "user": {
+        "team_name": "기아 타이거즈",
+        "point": [
+            30,
+            503
         ]
     },
-    "opponent" : {
-        "team_name" : "기아",
-        "point" : [
-                1,2,2
+    "opponent": {
+        "team_name": "롯데 자이언츠",
+        "point": [
+            3,
+            2,
+            5
         ]
     }
 }
@@ -172,62 +183,53 @@ https://documenter.getpostman.com/view/15264844/TzRNEpcQ
 ### Response 포맷
 ```json
 {
-    "user" :{
-        "team_name" : "두산",
-        "players" : [
+    "game_id": 2,
+    "user": {
+        "team_name": "기아 타이거즈",
+        "players": [
             {
-                "id" : 1,
-                "name" : "양의지",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
+                "id": 19,
+                "name": "나지완",
+                "type": "투수",
+                "at_bat": 2,
+                "hits": 1,
+                "out": 1,
+                "average": 0.5
             },
             {
-                "id" : 2,
-                "name" : "유희관",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
+                "id": 20,
+                "name": "최형우",
+                "type": "타자",
+                "at_bat": 2,
+                "hits": 0,
+                "out": 2,
+                "average": 0.0
             },
-            {
-                "id" : 3,
-                "name" : "메시",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
-            }
+             ...
         ]
     },
-    "opponent" : {
-        "team_name" : "기아",
-        "players" : [
+    "opponent": {
+        "team_name": "롯데 자이언츠",
+        "players": [
             {
-                "id" : 4,
-                "name" : "호날두",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
+                "id": 46,
+                "name": "정훈",
+                "type": "투수",
+                "at_bat": 2,
+                "hits": 2,
+                "out": 2,
+                "average": 1.0
             },
             {
-                "id" : 5,
-                "name" : "추신수",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
+                "id": 47,
+                "name": "손아섭",
+                "type": "타자",
+                "at_bat": 2,
+                "hits": 0,
+                "out": 2,
+                "average": 0.0
             },
-            {
-                "id" : 6,
-                "name" : "추성훈",
-                "at_bat" : 1,
-                "hits" : 1,
-                "out" : 0,
-                "average" : 1.000
-            }
+            ...
         ]
     }
 }
