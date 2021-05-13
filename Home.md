@@ -10,4 +10,4 @@
 
 ## CPR WIKI 😀
 - [CPR : 협업룰](https://github.com/ChoiGiSung/baseball/wiki/CPR-협업룰) 
-- [CPR : API 설계 (1주차)](https://github.com/ChoiGiSung/baseball/wiki/baseball-API-설계)
+- [CPR : API 설계 (1주차)](https://github.com/ChoiGiSung/baseball/wiki/%5BBE%5D-Baseball-API-설계)
