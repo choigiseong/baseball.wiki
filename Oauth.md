@@ -4,7 +4,8 @@
 처음 login 요청은 http://52.78.180.217/login으로 한다.
 
 이후 backend는 access token을 DB에 저장하고 jwt 토큰을 FE에 반환 한다.
-http authorization 헤더에 jwt를 반환한다.
+http authorization 헤더에 jwt를 반환한다.  
+
 ![image](https://user-images.githubusercontent.com/60220562/118066826-5b3e8b00-b3da-11eb-803c-57289ec461a8.png)  
 
 1. 만료 되지 않은 jwt
